@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="384" viewBox="0 0 960 384" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">LazyTax Universe</title>
+  <desc id="hero-desc">A midnight field atlas. Large cream lettering sits beside a mint gas giant, its striped rings, and two small moons.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="0.22" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101a30"/><stop offset=".52" stop-color="#101a2d"/><stop offset="1" stop-color="#141c35"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#344e64" stop-opacity=".56"/><stop offset=".54" stop-color="#45516a" stop-opacity=".18"/><stop offset="1" stop-color="#23364e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="globe" cx=".27" cy=".21" r=".89">
+      <stop stop-color="#f0f1c8"/><stop offset=".29" stop-color="#b6e3cc"/><stop offset=".54" stop-color="#7cbeb5"/><stop offset=".77" stop-color="#568894"/><stop offset="1" stop-color="#554b71"/>
+    </radialGradient>
+    <radialGradient id="terminator" cx=".25" cy=".22" r=".85">
+      <stop offset=".3" stop-color="#252844" stop-opacity="0"/><stop offset=".7" stop-color="#343e5b" stop-opacity=".12"/><stop offset=".93" stop-color="#302843" stop-opacity=".62"/><stop offset="1" stop-color="#3b304f" stop-opacity=".71"/>
+    </radialGradient>
+    <linearGradient id="rim" x2=".94" y2=".67"><stop stop-color="#fff0cb"/><stop offset=".53" stop-color="#b7d6c8"/><stop offset="1" stop-color="#8e7fa8"/></linearGradient>
+    <linearGradient id="belt" x1="0" y1="0" x2="1" y2=".13">
+      <stop stop-color="#b19aae"/><stop offset=".13" stop-color="#f0ba9d"/><stop offset=".34" stop-color="#ffe2af"/><stop offset=".53" stop-color="#eab8a2"/><stop offset=".76" stop-color="#ae8da8"/><stop offset="1" stop-color="#8a88b0"/>
+    </linearGradient>
+    <radialGradient id="violet-moon" cx=".28" cy=".24" r=".84"><stop stop-color="#f2decf"/><stop offset=".36" stop-color="#c7b4d6"/><stop offset=".78" stop-color="#9787b2"/><stop offset="1" stop-color="#655f86"/></radialGradient>
+    <radialGradient id="coral-moon" cx=".25" cy=".23" r=".87"><stop stop-color="#ffe6ba"/><stop offset=".47" stop-color="#efb197"/><stop offset="1" stop-color="#946b83"/></radialGradient>
+    <clipPath id="planet-clip"><circle r="101"/></clipPath>
+    <pattern id="dots" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".73" fill="#a4bbc4" opacity=".16"/></pattern>
+    <path id="near-belt" d="M-202 0 A202 49 0 0 0 202 0 L152 0 A152 30 0 0 1 -152 0 Z"/>
+    <path id="spark" d="M0 -5.6 Q.7 -1 4.5 0 Q.7 1 0 5.6 Q-.7 1 -4.5 0 Q-.7 -1 0 -5.6Z"/>
+  </defs>
+  <style>
+    .headline{font-family:Georgia,'Times New Roman',serif;font-size:100px;font-weight:700;letter-spacing:-5.5px;fill:#fff0d5}
+    .imprint{font-family:'Courier New',monospace;font-size:22px;font-weight:700;letter-spacing:1.5px;fill:#b5dfd1}
+    .scout{animation:float-scout 12s ease-in-out infinite alternate}
+    .beacon{animation:glimmer 7s ease-in-out infinite alternate}
+    .track{animation:track-walk 90s linear infinite}
+    @keyframes float-scout{from{transform:translate(0,0)}to{transform:translate(4px,-5px)}}
+    @keyframes glimmer{from{opacity:.55}to{opacity:.96}}
+    @keyframes track-walk{to{stroke-dashoffset:-48}}
+    @media (prefers-reduced-motion:reduce){.scout,.beacon,.track{animation:none!important}}
+  </style>
+  <rect width="960" height="384" fill="#101a30"/>
+  <rect width="960" height="384" fill="url(#paper)"/>
+  <ellipse cx="727" cy="195" rx="269" ry="243" fill="url(#aura)"/>
+  <path fill="url(#dots)" d="M492 21H938V363H492Z"/>
+  <g stroke="#65768c" opacity=".44" fill="none">
+    <path d="M21 47V21H47M913 21H939V47M939 337V363H913M47 363H21V337"/>
+  </g>
+  <g fill="#afc1cd" opacity=".76">
+    <circle cx="487" cy="94" r="1.5"/><circle cx="559" cy="119" r="1.2"/><circle cx="533" cy="172" r="1.4"/><circle cx="634" cy="41" r="1.1"/><circle cx="770" cy="36" r="1.4"/><circle cx="819" cy="68" r="1.1"/>
+    <circle cx="903" cy="107" r="1.4"/><circle cx="885" cy="299" r="1.7"/><circle cx="832" cy="316" r="1.1"/><circle cx="749" cy="341" r="1.3"/><circle cx="572" cy="344" r="1.2"/><circle cx="496" cy="230" r="1.1"/>
+  </g>
+  <g fill="#d7e1d4"><use href="#spark" x="598" y="67"/><use href="#spark" x="858" y="278" class="beacon"/></g>
+  <g transform="translate(724 194)">
+    <!-- Survey tracks lie in different orbital planes. -->
+    <g fill="none" stroke="#9bafc3"><ellipse rx="161" ry="102" transform="rotate(43)" opacity=".32"/><ellipse class="track" rx="198" ry="84" stroke-dasharray="2 10" stroke-width="1.3" transform="rotate(-34)" opacity=".46"/></g>
+    <g transform="rotate(-21)">
+      <path d="M-202 0 A202 49 0 0 1 202 0 L152 0 A152 30 0 0 0 -152 0 Z" fill="url(#belt)"/>
+      <path d="M-186 0A186 41 0 0 1 186 0" fill="none" stroke="#443e59" stroke-width="3.4"/>
+      <path d="M-202 0A202 49 0 0 1 202 0" fill="none" stroke="#d4bebc" stroke-width="1.3"/>
+    </g>
+    <circle r="101" fill="url(#globe)"/>
+    <g clip-path="url(#planet-clip)">
+      <!-- Sweeping, hand-drawn cloud seams wrap across the limb. -->
+      <g transform="rotate(-13)">
+        <path d="M-110-65Q-49-38-11-50T106-58L107-70Q48-59 8-65T-110-78Z" fill="#e9ebcc" opacity=".77"/>
+        <path d="M-111-44C-57-16-2-26 26-35S71-42 110-29L110-17Q70-27 36-20C-26-4-69-15-112-33Z" fill="#74b5af" opacity=".73"/>
+        <path d="M-111-42C-61-19-18-17 23-31S79-40 105-31" fill="none" stroke="#d6e6ca" stroke-width="3.7"/>
+        <path d="M-115-13C-72 13-36 18 5 12C24 9 20 0 36 0C52-1 55 10 77 7Q98 4 109 7L110 23Q75 18 48 26T-43 34Q-91 26-115 7Z" fill="#91aeb5"/>
+        <path d="M-107 0C-63 28-27 27 5 22S42 7 61 12S91 13 109 10" fill="none" stroke="#c4d5c8" stroke-width="5"/>
+        <path d="M-104 34Q-47 65 8 49T110 43L110 58Q71 54 36 65T-32 78Q-91 68-104 58Z" fill="#7896a1"/>
+        <path d="M-104 49Q-41 79 16 59T108 56" fill="none" stroke="#c7bac2" stroke-width="3.4"/>
+        <path d="M-90 73Q-41 98 16 84T91 78" fill="none" stroke="#9eacb1" stroke-width="8"/>
+        <path d="M-74-84Q-41-68-6-76T58-85" fill="none" stroke="#fff0d3" stroke-width="2.9" opacity=".8"/>
+      </g>
+      <circle r="101" fill="url(#terminator)"/>
+      <g transform="rotate(-21) translate(4 8)"><use href="#near-belt" fill="#283044" opacity=".31"/></g>
+    </g>
+    <circle r="101" fill="none" stroke="url(#rim)" stroke-width="1.8"/>
+    <g transform="rotate(-21)">
+      <use href="#near-belt" fill="url(#belt)"/>
+      <g fill="none"><path d="M-202 0A202 49 0 0 0 202 0" stroke="#d9bcae" stroke-width="1.6"/><path d="M-190 0A190 43 0 0 0 190 0" stroke="#f5d4ae" stroke-width="1.5"/>
+        <path d="M-182 0A182 39 0 0 0 182 0" stroke="#51485e" stroke-width="3.4"/><path d="M-173 0A173 36 0 0 0 173 0" stroke="#f7d8b4" stroke-width="1.8"/>
+        <path d="M-152 0A152 30 0 0 0 152 0" stroke="#b198a4" stroke-width="1.4"/></g>
+    </g>
+  </g>
+  <g transform="translate(855 68)"><g class="scout"><circle r="15.5" fill="url(#violet-moon)" stroke="#beadc7" stroke-width=".9"/><path d="M-10-5q3-5 8-4M4 3q2-2 5-1" fill="none" stroke="#9b89a5" stroke-width="2.1" stroke-linecap="round" opacity=".55"/></g></g>
+  <g transform="translate(588 298)"><circle r="8.5" fill="url(#coral-moon)" stroke="#d6a18e" stroke-width=".8"/></g>
+  <g transform="translate(58 70)" stroke="#ace0cc" fill="none" stroke-width="1.6"><circle r="7.5"/><path d="M-14 0H-4M4 0H14M0-14V-4M0 4V14"/></g>
+  <text x="85" y="77" class="imprint" xml:space="preserve">LTU  /  FIELD ATLAS</text>
+  <g class="headline"><text x="50" y="186">LazyTax</text><text x="50" y="275">Universe</text></g>
+  <g transform="translate(57 326)"><path d="M0 0H185" fill="none" stroke="#556478" stroke-width="1"/><path d="M0 0H36" stroke="#a4d5c2" stroke-width="4"/><path d="M41 0H56" stroke="#eab299" stroke-width="4"/><path d="M61 0H70" stroke="#a998bd" stroke-width="4"/><path d="M185-3V3" stroke="#7b8b9a"/></g>
+</svg>
